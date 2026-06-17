@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "automatedwebscrapetsarticlespredictionmachine"
+version = "0.1.0"
+description = "Forecasting and local-LLM pipeline for FRED time series and market-moving articles."
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "PyYAML>=6.0",
+    "requests>=2.32",
+    "scikit-learn>=1.5",
+    "statsmodels>=0.14",
+    "torch>=2.6",
+]
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu128", marker = "sys_platform == 'win32' or sys_platform == 'linux'" },
+    { index = "pytorch-cpu", marker = "sys_platform == 'darwin'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[project.scripts]
+awtapm = "awtapm.cli.main:main"
+awtapm-download-fred = "awtapm.cli.download_fred:main"
+awtapm-download-fred-batch = "awtapm.cli.download_fred_batch:main"
+awtapm-benchmark = "awtapm.cli.run_benchmark:main"
+awtapm-explain = "awtapm.cli.explain_forecast:main"
+awtapm-run-full = "awtapm.cli.run_full_pipeline:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,43 @@
+{
+  "variant": "longer_lookback",
+  "config": {
+    "hidden_size": 96,
+    "num_layers": 2,
+    "dense_units": 32,
+    "dropout": 0.2,
+    "epochs": 80,
+    "batch_size": 32,
+    "learning_rate": 0.0005,
+    "patience": 12,
+    "lags": 36,
+    "weight_decay": 0.0001
+  },
+  "ridge_in_sample_r2": 0.0535,
+  "elapsed_s": 3.6,
+  "metrics": [
+    {
+      "label": "bilstm",
+      "rmse": 4157.707453215956,
+      "mae": 3667.1706265694547,
+      "mape_pct": 49.60948006265112,
+      "smape_pct": 69.0719431214994,
+      "directional_accuracy_pct": 46.875
+    },
+    {
+      "label": "bilstm+text",
+      "rmse": 3780.54252928782,
+      "mae": 3241.3723550103077,
+      "mape_pct": 42.84274632191872,
+      "smape_pct": 57.791816034647894,
+      "directional_accuracy_pct": 37.5
+    },
+    {
+      "label": "naive_last_train",
+      "rmse": 3192.6823650282427,
+      "mae": 2678.085689919659,
+      "mape_pct": 35.48976125514039,
+      "smape_pct": 44.66110163352322,
+      "directional_accuracy_pct": 0.0
+    }
+  ]
+}

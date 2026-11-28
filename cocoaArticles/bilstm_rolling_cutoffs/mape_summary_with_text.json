@@ -1,0 +1,31 @@
+{
+  "validation_months": 12,
+  "test_months": 45,
+  "ridge_intercept": 2.8001644898634157,
+  "metrics": [
+    {
+      "label": "bilstm_1step",
+      "rmse": 2629.6494741800125,
+      "mae": 1965.286953967204,
+      "mape_pct": 27.081802798637028,
+      "smape_pct": 33.48772297885966,
+      "directional_accuracy_pct": 68.18181818181817
+    },
+    {
+      "label": "bilstm_1step+text",
+      "rmse": 2626.451097211531,
+      "mae": 1952.625881992655,
+      "mape_pct": 26.735429342328608,
+      "smape_pct": 33.094078657341655,
+      "directional_accuracy_pct": 65.9090909090909
+    },
+    {
+      "label": "naive_1step",
+      "rmse": 925.9237431072912,
+      "mae": 653.5453708526207,
+      "mape_pct": 10.258205214776822,
+      "smape_pct": 10.3228421787329,
+      "directional_accuracy_pct": 70.45454545454545
+    }
+  ]
+}

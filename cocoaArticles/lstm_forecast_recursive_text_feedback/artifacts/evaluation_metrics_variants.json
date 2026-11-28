@@ -1,0 +1,22 @@
+{
+  "A) raw feedback, raw output": {
+    "MAPE": 59.79,
+    "RMSE": 4241.0
+  },
+  "B) raw feedback, +text output": {
+    "MAPE": 24.63,
+    "RMSE": 1853.0
+  },
+  "C) corrected feedback, raw output": {
+    "MAPE": 32.79,
+    "RMSE": 2911.0
+  },
+  "D) corrected feedback, +text output": {
+    "MAPE": 29.17,
+    "RMSE": 1770.0
+  },
+  "naive 1-step": {
+    "MAPE": 10.87,
+    "RMSE": 782.0
+  }
+}

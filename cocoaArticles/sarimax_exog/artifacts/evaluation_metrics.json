@@ -1,0 +1,68 @@
+{
+  "train_end": "2024-12",
+  "forecast_months": 21,
+  "best_order_base": [
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      12
+    ]
+  ],
+  "best_order_exog": [
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      12
+    ]
+  ],
+  "aic_base": 5216.182010102253,
+  "aic_exog": 5202.665823895473,
+  "exog_coefficients": {
+    "bull_strength": 14.059830304539586,
+    "bear_strength": -3.1341607381475063,
+    "n_articles_carry": -20.78577813303868
+  },
+  "exog_p_values": {
+    "bull_strength": 0.0007080002362643805,
+    "bear_strength": 0.7013972782243103,
+    "n_articles_carry": 0.015812301115748283
+  },
+  "metrics": [
+    {
+      "label": "sarimax_base",
+      "rmse": 7996.975147096828,
+      "mae": 7249.3803138919275,
+      "mape_pct": 145.66961087462283,
+      "smape_pct": 73.49651547833149,
+      "directional_accuracy_pct": 35.0
+    },
+    {
+      "label": "sarimax_with_exog",
+      "rmse": 7574.8735534882,
+      "mae": 6845.3698208316155,
+      "mape_pct": 137.89060000388776,
+      "smape_pct": 71.13329331138134,
+      "directional_accuracy_pct": 50.0
+    },
+    {
+      "label": "naive_last_train",
+      "rmse": 4497.232279027143,
+      "mae": 4023.1891530762896,
+      "mape_pct": 81.98753894152168,
+      "smape_pct": 51.46986944962833,
+      "directional_accuracy_pct": 0.0
+    }
+  ]
+}

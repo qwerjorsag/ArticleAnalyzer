@@ -1,0 +1,10 @@
+slice,model,MAPE,RMSE,n
+pre-cutoff (1994-01 → 2024-06),BiLSTM,5.39,465.0,366
+pre-cutoff (1994-01 → 2024-06),BiLSTM+text,30.27,1141.0,36
+pre-cutoff (1994-01 → 2024-06),naive_1step,4.42,238.0,365
+post-cutoff (2024-07 → 2026-09),BiLSTM,51.22,4336.0,27
+post-cutoff (2024-07 → 2026-09),BiLSTM+text,28.87,2604.0,27
+post-cutoff (2024-07 → 2026-09),naive_1step,10.88,902.0,26
+celkem (combined),BiLSTM,8.54,1222.0,393
+celkem (combined),BiLSTM+text,29.67,1911.0,63
+celkem (combined),naive_1step,4.88,332.0,392

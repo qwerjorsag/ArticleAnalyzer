@@ -1,0 +1,17 @@
+{
+  "source_url": "https://content.guardianapis.com/search",
+  "query": "cocoa OR cacao",
+  "fetched_at": "2026-10-13T13:04:12.172075+00:00",
+  "finished_at": "2026-10-13T13:04:56.597363+00:00",
+  "records_saved": 4344,
+  "total_available": 4344,
+  "pages_total": 22,
+  "page_size": 200,
+  "order_by": "newest",
+  "from_date": null,
+  "to_date": null,
+  "oldest_publication_date": "1957-03-06T17:39:08Z",
+  "newest_publication_date": "2026-10-12T06:00:48Z",
+  "completed": true,
+  "stopped_reason": ""
+}

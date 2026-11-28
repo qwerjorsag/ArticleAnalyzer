@@ -1,0 +1,31 @@
+{
+  "n_months_evaluated": 27,
+  "coverage_start": "2024-07-01",
+  "coverage_end": "2026-09-01",
+  "metrics": [
+    {
+      "label": "bilstm_baseline",
+      "rmse": 4335.921628374021,
+      "mae": 3763.698735150829,
+      "mape_pct": 51.22328695000342,
+      "smape_pct": 72.92644432478167,
+      "directional_accuracy_pct": 46.15384615384615
+    },
+    {
+      "label": "bilstm_plus_text",
+      "rmse": 2604.330133578991,
+      "mae": 2110.4091188226926,
+      "mape_pct": 28.867403023318357,
+      "smape_pct": 34.317610878293216,
+      "directional_accuracy_pct": 57.692307692307686
+    },
+    {
+      "label": "naive_last_train",
+      "rmse": 2624.009702981606,
+      "mae": 2186.666537753691,
+      "mape_pct": 43.761245268357335,
+      "smape_pct": 31.825362771422782,
+      "directional_accuracy_pct": 0.0
+    }
+  ]
+}

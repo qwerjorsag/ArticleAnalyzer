@@ -1,0 +1,23 @@
+{
+  "start_target": "2024-01-01",
+  "end_target": "2026-09-01",
+  "n_months": 33,
+  "metrics": [
+    {
+      "label": "bilstm_1step",
+      "rmse": 3066.341421523667,
+      "mae": 2597.297299891748,
+      "mape_pct": 34.55519848348633,
+      "smape_pct": 43.188753795540414,
+      "directional_accuracy_pct": 56.25
+    },
+    {
+      "label": "naive_1step",
+      "rmse": 1075.375573867859,
+      "mae": 830.9954202025484,
+      "mape_pct": 12.243657062857674,
+      "smape_pct": 12.28120187277894,
+      "directional_accuracy_pct": 56.25
+    }
+  ]
+}

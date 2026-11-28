@@ -1,0 +1,17 @@
+{
+  "BiLSTM raw recursive (puvodni)": {
+    "MAPE": 59.79,
+    "RMSE": 4241.0,
+    "n": 21
+  },
+  "BiLSTM + text feedback (nove)": {
+    "MAPE": 29.17,
+    "RMSE": 1770.0,
+    "n": 21
+  },
+  "naive 1-step (y[t]=y[t-1])": {
+    "MAPE": 10.87,
+    "RMSE": 782.0,
+    "n": 21
+  }
+}

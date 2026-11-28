@@ -1,0 +1,19 @@
+{
+  "full_range_2014_2026_metrics": [
+    {
+      "label": "bilstm_1step",
+      "mape_pct": 10.80442543162307,
+      "rmse": 1430.3590732414257
+    },
+    {
+      "label": "bilstm_1step+text",
+      "mape_pct": 21.633199142912506,
+      "rmse": 2333.8937451913825
+    },
+    {
+      "label": "naive_1step",
+      "mape_pct": 5.597182720968802,
+      "rmse": 512.4779263779421
+    }
+  ]
+}

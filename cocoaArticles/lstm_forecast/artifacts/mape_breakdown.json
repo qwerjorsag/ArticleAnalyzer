@@ -1,0 +1,53 @@
+{
+  "pre-cutoff (1994-01 \u2192 2024-12)": {
+    "BiLSTM": {
+      "MAPE": 6.07,
+      "RMSE": 619.0,
+      "n": 372
+    },
+    "BiLSTM+text": {
+      "MAPE": 42.06,
+      "RMSE": 1606.0,
+      "n": 36
+    },
+    "naive_1step": {
+      "MAPE": 4.55,
+      "RMSE": 286.0,
+      "n": 371
+    }
+  },
+  "post-cutoff (2025-01 \u2192 2026-09)": {
+    "BiLSTM": {
+      "MAPE": 59.79,
+      "RMSE": 4241.0,
+      "n": 21
+    },
+    "BiLSTM+text": {
+      "MAPE": 24.63,
+      "RMSE": 1853.0,
+      "n": 21
+    },
+    "naive_1step": {
+      "MAPE": 11.28,
+      "RMSE": 798.0,
+      "n": 20
+    }
+  },
+  "celkem (combined)": {
+    "BiLSTM": {
+      "MAPE": 8.94,
+      "RMSE": 1151.0,
+      "n": 393
+    },
+    "BiLSTM+text": {
+      "MAPE": 35.64,
+      "RMSE": 1701.0,
+      "n": 57
+    },
+    "naive_1step": {
+      "MAPE": 4.88,
+      "RMSE": 332.0,
+      "n": 392
+    }
+  }
+}

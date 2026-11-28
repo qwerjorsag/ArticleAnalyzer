@@ -1,0 +1,88 @@
+{
+  "train_end": "2024-12",
+  "val_months": 24,
+  "forecast_months": 21,
+  "naive_last_train": 10412.18571198528,
+  "per_model": {
+    "ses": {
+      "base": {
+        "label": "ses",
+        "rmse": 4497.232246030747,
+        "mae": 4023.189119467578,
+        "mape_pct": 81.98753832624081,
+        "smape_pct": 51.469869158583236,
+        "directional_accuracy_pct": 0.0
+      },
+      "combined": {
+        "label": "ses+text",
+        "rmse": 6999.772499148834,
+        "mae": 6789.498982180553,
+        "mape_pct": 126.94105004554059,
+        "smape_pct": 72.20076740124362,
+        "directional_accuracy_pct": 55.00000000000001
+      }
+    },
+    "holt": {
+      "base": {
+        "label": "holt",
+        "rmse": 7807.515888032304,
+        "mae": 6966.591955284469,
+        "mape_pct": 140.52736896505553,
+        "smape_pct": 71.51040376591311,
+        "directional_accuracy_pct": 45.0
+      },
+      "combined": {
+        "label": "holt+text",
+        "rmse": 10121.36876372994,
+        "mae": 9715.356447690336,
+        "mape_pct": 184.9875458948983,
+        "smape_pct": 87.9091242167264,
+        "directional_accuracy_pct": 55.00000000000001
+      }
+    },
+    "hw_add": {
+      "base": {
+        "label": "hw_add",
+        "rmse": 7909.8391101526495,
+        "mae": 7060.335286154404,
+        "mape_pct": 142.43577892319982,
+        "smape_pct": 72.03959060978087,
+        "directional_accuracy_pct": 45.0
+      },
+      "combined": {
+        "label": "hw_add+text",
+        "rmse": 10210.416781616057,
+        "mae": 9798.088835413408,
+        "mape_pct": 186.69414615225176,
+        "smape_pct": 88.27585119662987,
+        "directional_accuracy_pct": 50.0
+      }
+    },
+    "hw_mul": {
+      "base": {
+        "label": "hw_mul",
+        "rmse": 25432.049057263506,
+        "mae": 22547.03528019549,
+        "mape_pct": 458.5857883046951,
+        "smape_pct": 119.01392056838391,
+        "directional_accuracy_pct": 25.0
+      },
+      "combined": {
+        "label": "hw_mul+text",
+        "rmse": 27547.819267840983,
+        "mae": 25279.68658047141,
+        "mape_pct": 502.7389603787979,
+        "smape_pct": 126.70731888584459,
+        "directional_accuracy_pct": 30.0
+      }
+    }
+  },
+  "naive": {
+    "label": "naive_last_train",
+    "rmse": 4497.232279027143,
+    "mae": 4023.1891530762896,
+    "mape_pct": 81.98753894152168,
+    "smape_pct": 51.46986944962833,
+    "directional_accuracy_pct": 0.0
+  }
+}

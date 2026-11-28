@@ -24,3 +24,16 @@ onlyOne/processedarticles/short_articles_review/*.csv
 onlyOne/processedarticles/short_articles_review/*.jsonl
 onlyOne/processedarticles/short_articles_review/*.json
 onlyOne/processedarticles/short_articles_review/*.txt
+
+# Secrets
+api.key
+
+# cocoaArticles: raw Guardian articles and other inputs (outputs and scores are tracked)
+cocoaArticles/articles.jsonl
+cocoaArticles/articles.csv
+cocoaArticles/**/chunks/
+# cocoaArticles: runtime leftovers
+cocoaArticles/**/*.pid
+cocoaArticles/**/.start_epoch
+cocoaArticles/**/logs/
+cocoaArticles/**/*.out

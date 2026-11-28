@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-10-14T02:02:31.338743Z",
+  "target_commodity": "cocoa beans (cocoa / chocolate raw material)",
+  "input_path": "/home/cernej/git/jirka/ArticleAnalyzer/cocoaArticles/scoring/chunks/chunk_2.jsonl",
+  "output_dir": "/home/cernej/git/jirka/ArticleAnalyzer/cocoaArticles/scoring/workers/w2",
+  "score_path": "/home/cernej/git/jirka/ArticleAnalyzer/cocoaArticles/scoring/workers/w2/article_cocoa_direction_value_horizon_scores.jsonl",
+  "ollama_url": "http://127.0.0.1:11435",
+  "ollama_model": "llama3.1:8b",
+  "resume": true,
+  "allow_excluded_types": false,
+  "total_records": 1086,
+  "scored_records": 1059,
+  "skipped_missing_date": 0,
+  "skipped_by_type": 27,
+  "duplicate_urls_removed": 0,
+  "resumed_records": 0,
+  "llm_calls": 1059,
+  "parse_failures": 1006,
+  "relevance_retries": 1030,
+  "new_records_written": 1059,
+  "direction_counts": {
+    "-1": 19,
+    "0": 1038,
+    "1": 2
+  },
+  "value_counts": {
+    "0": 1012,
+    "1": 10,
+    "2": 17,
+    "3": 7,
+    "4": 12,
+    "5": 1
+  },
+  "horizon_counts": {
+    "0": 1007,
+    "3": 21,
+    "6": 26,
+    "12": 4,
+    "24": 1
+  },
+  "publication_month_counts_top": {
+    "2025-12-01": 7,
+    "2025-04-01": 7,
+    "2023-12-01": 7,
+    "2015-04-01": 7,
+    "2015-02-01": 7,
+    "2014-11-01": 7,
+    "2014-10-01": 7,
+    "2011-01-01": 7,
+    "2010-12-01": 7,
+    "2007-11-01": 7,
+    "2004-11-01": 7,
+    "2024-12-01": 6,
+    "2024-04-01": 6,
+    "2022-11-01": 6,
+    "2017-09-01": 6,
+    "2016-03-01": 6,
+    "2015-06-01": 6,
+    "2015-03-01": 6,
+    "2015-01-01": 6,
+    "2014-09-01": 6
+  }
+}

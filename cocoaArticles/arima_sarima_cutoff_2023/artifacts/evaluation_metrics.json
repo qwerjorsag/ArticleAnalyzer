@@ -1,0 +1,57 @@
+{
+  "train_end": "2023-12",
+  "val_months": 24,
+  "forecast_months": 33,
+  "arima": {
+    "base": {
+      "label": "arima",
+      "rmse": 3197.855053933608,
+      "mae": 2682.92981088387,
+      "mape_pct": 35.547995054393944,
+      "smape_pct": 44.76586950389309,
+      "directional_accuracy_pct": 62.5
+    },
+    "combined": {
+      "label": "arima+text",
+      "rmse": 2796.449595915525,
+      "mae": 2323.5784610345795,
+      "mape_pct": 31.689682402807655,
+      "smape_pct": 37.40783185922552,
+      "directional_accuracy_pct": 37.5
+    },
+    "naive": {
+      "label": "naive_last_train",
+      "rmse": 3192.6823650282427,
+      "mae": 2678.085689919659,
+      "mape_pct": 35.48976125514039,
+      "smape_pct": 44.66110163352322,
+      "directional_accuracy_pct": 0.0
+    }
+  },
+  "sarima": {
+    "base": {
+      "label": "sarima",
+      "rmse": 7107.404186518355,
+      "mae": 6822.490962565238,
+      "mape_pct": 100.67996102814934,
+      "smape_pct": 199.99980952545476,
+      "directional_accuracy_pct": 59.375
+    },
+    "combined": {
+      "label": "sarima+text",
+      "rmse": 4379.6041319434025,
+      "mae": 3874.922586547778,
+      "mape_pct": 52.48418071405262,
+      "smape_pct": 74.76598013286751,
+      "directional_accuracy_pct": 43.75
+    },
+    "naive": {
+      "label": "naive_last_train",
+      "rmse": 3192.6823650282427,
+      "mae": 2678.085689919659,
+      "mape_pct": 35.48976125514039,
+      "smape_pct": 44.66110163352322,
+      "directional_accuracy_pct": 0.0
+    }
+  }
+}
